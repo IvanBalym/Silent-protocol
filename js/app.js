@@ -24,7 +24,14 @@
   let draft = null; // final report draft
   let pixelThanks = false;
 
-  if (!token) return renderLanding();
+  if (!token) {
+    // Landing page returns early, before the main click handler is attached — wire the language switch here.
+    root.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-lang]');
+      if (b) setLang(b.dataset.lang);
+    });
+    return renderLanding();
+  }
 
   KEYS.forEach((k) => store.watch(k, (v) => {
     S[k] = v;
