@@ -17,15 +17,15 @@ window.CID_CONFIG = {
 
   // Paste your Firebase web app config here (Firebase console → Project settings → Your apps → Web).
   // Project: silent-protocol-project.
-  // TODO: fill apiKey, databaseURL and appId from the console (they were cut off in the screenshot).
-  // While databaseURL is empty the game falls back to local demo mode.
+  // TODO: fill full apiKey and appId from the console (they were truncated).
   FIREBASE: {
     apiKey: '',
     authDomain: 'silent-protocol-project.firebaseapp.com',
-    databaseURL: '', // shown at the top of Realtime Database page, e.g. https://silent-protocol-project-default-rtdb.europe-west1.firebasedatabase.app
+    databaseURL: 'https://silent-protocol-project-default-rtdb.europe-west1.firebasedatabase.app',
     projectId: 'silent-protocol-project',
     messagingSenderId: '244590024130',
     appId: '',
+    measurementId: 'G-KKTDZEFSG3',
   },
 
   DEFAULT_DURATION_MIN: 60,
